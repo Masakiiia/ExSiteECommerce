@@ -9,13 +9,18 @@
 </head>
 <body>
     <header>
-        <h1>Cdiscount</h1>
+        <div class="header-container">
+            <h1>Cdiscount</h1>
+            <input class="SearchArticle" type="text" placeholder="Search..">
+            <div class="toggleDarkMode">
+                <button class="buttonToggleMode" onclick="DarkMode()">Dark Mode</button>
+            </div>
+        </div>
         <nav>
             <ul>
                 <li><a href="#articles">Liste d'articles</a></li>
             </ul>
         </nav>
-        <button class="toggleDarkMode" onclick="DarkMode()">Dark Mode</button>
     </header>
     <main>
         <section id="articles">
@@ -33,6 +38,13 @@
                     <h1 class="test">Stylo</h1>
                     <p class="price">5 euros</p>
                     <p class="test">Ces stylos sont parfait pour écrire dans le carnet !!</p>
+                    <button>Ajouter au panier</button>
+                </div>
+                <div>
+                    <img src="https://imgs.search.brave.com/ujB3lMyiGjYiJN5oAi9jOvmkvf5vebHqTQU8NlJOcyU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDFxZWRaSTcyZEwu/anBn" alt="booster brainrot" style="width:100%">
+                    <h1 class="test">Booster Brainrot</h1>
+                    <p class="price">9 euros</p>
+                    <p class="test">De superbes cartes à collectionner !!!</p>
                     <button>Ajouter au panier</button>
                 </div>
             </div>
