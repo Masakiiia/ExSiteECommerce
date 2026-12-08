@@ -1,16 +1,26 @@
-# React + Vite
+﻿# ExSiteECommerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Je pars du site de CDiscount
 
-Currently, two official plugins are available:
+## Techno utilisée : Html, CSS, JS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Taches a réaliser
+- Conception de la page + style
+- Pour le darkMode : j'ai créer une class ".dark-mode" qui part de body et ensuite j'ai créer un bouton qui appelle ma fonction js, qui grâce a la propriété classList.toggle applique le style de la classe au click sur le bouton
+- responsive
+- Accessibilité : :focus-visible{
+  outline: 1px solid blue;
+  outline-offset: 3px;
+  }
+  (demandé au partiel)
 
-## React Compiler
+## Migration vers REACT
+Objectif migrer notre projet en html, css, js en React
+- installer React
+- Créer nos composants 
+- Séparer le css pour chaque composant
+- props pour avoir 4 cartes différentes générées dynamiquement avec map
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Source utilisées
+- W3C (https://www.w3schools.com/css/css3_flexbox.asp)
+- MDN (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)
