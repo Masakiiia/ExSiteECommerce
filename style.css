@@ -73,7 +73,6 @@ nav a{
 
 .card button {
     border: none;
-    outline: 0;
     padding: 12px;
     color: white;
     background-color: blue;
@@ -84,7 +83,7 @@ nav a{
 }
 
 :focus-visible{
-    outline: 1px solid white;
+    outline: 3px solid #ff8800;
     outline-offset: 3px;
 }
 
