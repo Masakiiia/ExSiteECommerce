@@ -5,10 +5,15 @@ const produits = [
     { id: 4, nom: "Sac", prix: 25, categorie: "Accessoires" }
 ];
 
-function DarkMode(){
-    var darkModeButton = document.body;
-    darkModeButton.classList.toggle("dark-mode");
-}
+const boutonTheme = document.querySelector("#theme-toggle");
+
+boutonTheme.addEventListener("click", function () {
+    document.documentElement.classList.toggle("dark");
+
+    const estSombre = document.documentElement.classList.contains("dark");
+    boutonTheme.textContent = estSombre ? "☀️ Mode clair" : "🌙 Mode sombre";
+    boutonTheme.setAttribute("aria-pressed", String(estSombre));
+});
 
 // console.log(produits[0].nom);
 // produits.forEach(function(produit) {
