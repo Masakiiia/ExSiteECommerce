@@ -1,0 +1,48 @@
+.card {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    text-align: center;
+    font-family: arial, serif;
+    margin-bottom: 20px;
+}
+.card .test{
+    color: black;
+}
+
+.card div{
+    background-color: var(--card);
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    padding: 20px;
+    font-size: 30px;
+    max-width: 400px;
+    max-height: 1000px;
+}
+
+.price {
+    color: grey;
+    font-size: 22px;
+}
+
+.card button {
+    border: none;
+    padding: 12px;
+    color: white;
+    background-color: var(--bleu);
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.card button:hover {
+    opacity: 0.7;
+}
+
+@media screen and (max-width: 767px) {
+    .card {
+        flex-direction: column;
+    }
+}

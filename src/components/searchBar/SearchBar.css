@@ -1,0 +1,11 @@
+.SearchArticle{
+    height: 30px;
+    width: 50%;
+    margin-top: 15px;
+    border-radius: 50px;
+    border: none;
+}
+
+#recherche{
+    background-color: white;
+}

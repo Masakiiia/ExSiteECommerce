@@ -1,0 +1,19 @@
+#theme-toggle {
+    cursor:pointer;
+    font:inherit;
+    font-weight:700;
+    padding:.65rem 1rem;
+    border:2px solid currentColor;
+    border-radius:10px;
+    background:transparent;
+    color:inherit;
+}
+#theme-toggle:hover {
+    background:rgba(255,255,255,.15);
+}
+
+.toggleDarkMode{
+    display: flex;
+    justify-content: flex-end;
+    background-color: var(--bleu-clair);
+}

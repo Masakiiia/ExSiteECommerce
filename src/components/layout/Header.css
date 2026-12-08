@@ -1,0 +1,14 @@
+header{
+    position: sticky;
+    top: 0;
+    padding: 10px 16px;
+    background-color: var(--bleu);
+    color: var(--card);
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-container{
+    display: flex;
+    justify-content: space-between;
+}

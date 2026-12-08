@@ -1,0 +1,26 @@
+nav a{
+    color: var(--card);
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+ul li a {
+    display: block;
+    color: var(--card);
+    padding: 14px 16px;
+    margin: 0 5px;
+    margin-top: 10px;
+    text-decoration: none;
+    background-color: var(--bleu-clair);
+    border-radius: 40px;
+}
+
+ul li a:hover {
+    opacity: 0.7;
+    border-style: solid;
+}
