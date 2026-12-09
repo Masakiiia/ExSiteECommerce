@@ -2,6 +2,7 @@ import "/src/components/layout/Header.css"
 import ThemeButton from "../button/ThemeButton.jsx";
 import SearchBar from "../searchBar/SearchBar.jsx";
 import NavBar from "./NavBar.jsx";
+import {NavLink} from "react-router";
 export default function Header({search, setSearch}) {
     return (
         <header>

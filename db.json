@@ -12,5 +12,15 @@
       "description": "Une gourde au top de la mode !", "prix": 18, "categorie": "Accessoires" },
     { "id": 5, "url": "https://imgs.search.brave.com/bOlJinnSINLxYSKieCbyYLCgRDynOh3UFnPZccw6vTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVuZGlsb3Nob3Au/aXQvMTMwNzE1Ny10/aGlja2JveF9kZWZh/dWx0L3NhYy1hLWRv/cy1pdGFsaWVuLWJy/YWlucm90LTQxLWNt/LXRyLXRveXMuanBn", "nom": "Sac",
       "description": "Un sac au top de la mode !", "prix": 25, "categorie": "Accessoires" }
+  ],
+  "animes": [
+    {"id": 1, "url": "https://imgs.search.brave.com/wfcgQwbX84VgwX1xJs6bO1mzmBqu5b2KcIiEJHMqD3I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9mci53/ZWIuaW1nMy5hY3N0/YS5uZXQvY18zMTBf/NDIwL3BpY3R1cmVz/LzE5LzA4LzAxLzA5/LzUyLzQ4MDMyMDMu/anBn", "nom": "Hunter X Hunter"},
+    {"id": 2, "url": "https://imgs.search.brave.com/iKzbiPt3ZwdNwIyzTquiPWuXoXuRL8-t40eoF3uj6bA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9lbi90aHVtYi85/Lzk0L05hcnV0b0Nv/dmVyVGFua29ib24x/LmpwZy8yNTBweC1O/YXJ1dG9Db3ZlclRh/bmtvYm9uMS5qcGc_/dXRtX3NvdXJjZT1l/bi53aWtpcGVkaWEu/b3JnJnV0bV9jYW1w/YWlnbj1wYXJzZXIm/dXRtX2NvbnRlbnQ9/dGh1bWJuYWls", "nom": "Naruto"}
+  ],
+
+  "users": [
+    {"id": 1, "nom": "Dupont", "prenom": "Paul", "age": 12, "role": "utilisateur"},
+    {"id": 2, "nom": "Baka", "prenom": "Naruto", "age": 1, "role": "utilisateur"},
+    {"id": 3, "nom": "Super", "prenom": "Admin", "age": 100000000, "role": "administrateur"}
   ]
 }
