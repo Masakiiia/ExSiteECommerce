@@ -1,11 +1,11 @@
-import Product from './ProductCard.jsx';
 import ProductCard from "./ProductCard.jsx";
-import {produits} from "../../data/produits.js";
-
-export default function ProductList(){
+export default function ProductList({produits, search}){
+    const filteredProduits = produits.filter(produit =>
+        produit.nom.toLowerCase().includes(search.toLowerCase())
+    );
     return (
         <div className="card">
-            {produits.map((produit) => (
+            {filteredProduits.map((produit) => (
                 <ProductCard key={produit.id} {...produit} />
             ))}
         </div>

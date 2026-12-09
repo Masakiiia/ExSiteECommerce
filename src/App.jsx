@@ -1,6 +1,8 @@
 import HomePage from './pages/HomePage'
 import "./index.css"
+import {useState} from "react";
 
 export default function App() {
-  return <HomePage />;
+  const [searchText, setSearchText] = useState('')
+  return <HomePage search={searchText} setSearch={setSearchText} />;
 }

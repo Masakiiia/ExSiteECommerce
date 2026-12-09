@@ -8,7 +8,7 @@
   --bleu-clair: #3d7aff;
   --card:white;
 }
-:root.dark {
+:root[data-theme="dark"] {
   color-scheme:dark;
   --fond:black;
   --texte:white;

@@ -1,17 +1,13 @@
 import "/src/components/button/ThemeButton.css"
+import useThemes from "../../hooks/useThemes.js";
 export default function ThemeButton() {
-    // const boutonTheme = document.querySelector("#theme-toggle");
-    //
-    // boutonTheme.addEventListener("click", function () {
-    //     document.documentElement.classList.toggle("dark");
-    //
-    //     const estSombre = document.documentElement.classList.contains("dark");
-    //     boutonTheme.textContent = estSombre ? "☀️ Mode clair" : "🌙 Mode sombre";
-    //     boutonTheme.setAttribute("aria-pressed", String(estSombre));
-    // });
+    const {theme, changerTheme} = useThemes();
     return (
-        <div className="toggleDarkMode">
-            <button id="theme-toggle" type="button" aria-pressed="false">Dark Mode</button>
-        </div>
-    )
+        <button type="button"
+                aria-pressed={theme === "dark"}
+                aria-label={theme === "dark" ? "Activer le thème clair" : "Activer le thème sombre"}
+                onClick={changerTheme}>
+            {theme === "dark" ? "☀" : "☾"}
+        </button>
+    );
 }
